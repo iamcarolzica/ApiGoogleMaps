@@ -1,0 +1,17 @@
+
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.openmeteoapp">
+
+    <uses-permission android:name="android.permission.INTERNET"/>
+
+    <application
+        android:label="OpenMeteoApp"
+        android:theme="@style/Theme.AppCompat.DayNight">
+        <activity android:name=".MainActivityJava">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>
